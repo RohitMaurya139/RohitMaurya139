@@ -148,17 +148,6 @@
 <img src="https://raw.githubusercontent.com/RohitMaurya139/RohitMaurya139/output/github-contribution-grid-snake-dark.svg"/>
 </p>
 
----
-
-# 🌟 GitHub Metrics
-
-> Configure lowlighter/metrics GitHub Action and generate:
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/RohitMaurya139/RohitMaurya139/main/github-metrics.svg"/>
-</p>
-
----
 
 # 📫 Connect With Me
 
