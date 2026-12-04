@@ -64,9 +64,48 @@
 
 # ⚡ Tech Arsenal
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,redux,typescript,javascript,java,python,tailwind,materialui,firebase,docker,git,github,vscode&perline=9" />
-</p>
+### 💻 Programming Languages
+
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=javascript,typescript,python,html,css](https://skillicons.dev/icons?i=javascript,typescript,python,html,css)" />
+\</p>
+
+### 🎨 Frontend Development
+
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,threejs](https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,threejs)" />
+\</p>
+
+### 🐍 Python Libraries & Data Visualization
+
+\<p align="center"> \<img src="[https://skillicons.dev/icons?i=numpy,pandas,matplotlib](https://skillicons.dev/icons?i=numpy,pandas,matplotlib)" /> \</p>
+
+\<p align="center"> \<img src="[https://img.shields.io/badge/Seaborn-Data%20Visualization-4C72B0?style=for-the-badge](https://img.shields.io/badge/Seaborn-Data%20Visualization-4C72B0?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Cufflinks-Interactive%20Charts-2C3E50?style=for-the-badge](https://img.shields.io/badge/Cufflinks-Interactive%20Charts-2C3E50?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Plotly-Visualization-3F4F75?style=for-the-badge&logo=plotly](https://img.shields.io/badge/Plotly-Visualization-3F4F75?style=for-the-badge\&logo=plotly)"/> \</p>
+
+### ⚙️ Backend Development
+
+\<p align="center"> \<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi,graphql](https://skillicons.dev/icons?i=nodejs,express,fastapi,graphql)" /> \</p>
+
+\<p align="center"> \<img src="[https://img.shields.io/badge/REST%20APIs-Backend%20Integration-009688?style=for-the-badge](https://img.shields.io/badge/REST%20APIs-Backend%20Integration-009688?style=for-the-badge)"/> \</p>
+
+### 🗄️ Databases & Storage
+
+\<p align="center"> \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres](https://skillicons.dev/icons?i=mongodb,mysql,postgres)" /> \<img src="[https://img.shields.io/badge/Vector%20Databases-AI%20Storage-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Vector%20Databases-AI%20Storage-8A2BE2?style=for-the-badge)"/> \</p>
+
+### 🤖 AI, Generative AI & LLM Engineering
+
+\<p align="center"> \<img src="[https://img.shields.io/badge/LangChain-Framework-1C3C3C?style=for-the-badge&logo=chainlink](https://img.shields.io/badge/LangChain-Framework-1C3C3C?style=for-the-badge\&logo=chainlink)"/> \<img src="[https://img.shields.io/badge/LangGraph-AI%20Agents-1C3C3C?style=for-the-badge](https://img.shields.io/badge/LangGraph-AI%20Agents-1C3C3C?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-6A5ACD?style=for-the-badge](https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-6A5ACD?style=for-the-badge)"/> \</p>
+
+\<p align="center"> \<img src="[https://img.shields.io/badge/LLM%20Integration-Generative%20AI-412991?style=for-the-badge](https://img.shields.io/badge/LLM%20Integration-Generative%20AI-412991?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/MCP-Model%20Context%20Protocol-008080?style=for-the-badge](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-008080?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/LLM%20Evaluation-AI%20Testing-FF9800?style=for-the-badge](https://img.shields.io/badge/LLM%20Evaluation-AI%20Testing-FF9800?style=for-the-badge)"/> \</p>
+
+### 🧑‍💻 AI Developer Tools
+
+\<p align="center"> \<img src="[https://img.shields.io/badge/Claude%20Code-AI%20Coding-D97757?style=for-the-badge&logo=anthropic&logoColor=white](https://img.shields.io/badge/Claude%20Code-AI%20Coding-D97757?style=for-the-badge\&logo=anthropic\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Cursor-AI%20Editor-000000?style=for-the-badge&logo=cursor](https://img.shields.io/badge/Cursor-AI%20Editor-000000?style=for-the-badge\&logo=cursor)"/> \<img src="[https://img.shields.io/badge/GitHub%20Copilot-AI%20Assistant-000000?style=for-the-badge&logo=githubcopilot](https://img.shields.io/badge/GitHub%20Copilot-AI%20Assistant-000000?style=for-the-badge\&logo=githubcopilot)"/> \<img src="[https://img.shields.io/badge/OpenAI%20Codex-AI%20Coding-412991?style=for-the-badge&logo=openai](https://img.shields.io/badge/OpenAI%20Codex-AI%20Coding-412991?style=for-the-badge\&logo=openai)"/> \</p>
+
+### 🛠️ Tools, DevOps & Cloud Platforms
+
+\<p align="center"> \<img src="[https://skillicons.dev/icons?i=git,github,docker,aws,vscode](https://skillicons.dev/icons?i=git,github,docker,aws,vscode)" /> \</p>
+
 
 ---
 
