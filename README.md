@@ -142,12 +142,6 @@
 
 ---
 
-# 🐍 Contribution Snake
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/RohitMaurya139/RohitMaurya139/output/github-contribution-grid-snake-dark.svg"/>
-</p>
-
 
 # 📫 Connect With Me
 
