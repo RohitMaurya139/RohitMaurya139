@@ -103,58 +103,7 @@
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=RohitMaurya139&theme=tokyo-night&hide_border=true&area=true"/>
 </p>
 
----
 
-# 🚀 Featured Projects
-
-## 🎬 KeyFrame AI
-
-Transform prompts, URLs, images, and assets into professional AI-generated videos with cinematic storytelling.
-
-<p align="center">
-<a href="https://github.com/RohitMaurya139/keyframe">
-<img src="./photo_6210914553227317559_w.jpg" width="100%">
-</a>
-</p>
-
----
-
-## 📧 MailFlow
-
-AI-powered email automation platform for smart inbox management and workflow automation.
-
-<p align="center">
-<a href="https://github.com/RohitMaurya139/Mailflow">
-<img src="./mailflow.PNG" width="100%">
-</a>
-</p>
-
----
-
-## 🌐 HelpDesk AI
-
-HelpDesk AI is an dynamic chatbot Integration PlatForm.
-
-<p align="center">
-<a href="https://github.com/RohitMaurya139/helpdesk-ai">
-<img src="./helpdesk.PNG" width="100%">
-</a>
-</p>
-
----
-
-## 💬 AI Insight Builder
-
-About
-AI Movie Insights Builder is an AI-powered web application that analyzes movies and provides detailed insights, including plot summaries, character analysis, themes, genres, ratings, and key takeaways
-
-<p align="center">
-<a href="https://github.com/RohitMaurya139/ai-movie-insights-builder">
-<img src="./ai-insight.PNG" width="100%">
-</a>
-</p>
-
----
 
 # 🎯 Current Focus
 
